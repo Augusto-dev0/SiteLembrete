@@ -1,85 +1,78 @@
-# AppLembrete — Vite + React
+# NoteUp
 
-Versão web do AppLembrete em React JS com Vite (UNINASSAU).
+## Objetivo
+O site tem como objetivo ajudar os usuários a organizarem tarefas, compromissos e lembretes importantes, enviando notificações para evitar esquecimentos.
 
-## Como rodar localmente
+---
 
+## Público-alvo
+- Estudantes
+- Trabalhadores
+- Pessoas que precisam organizar rotinas
+
+---
+
+## Funcionalidades
+- Cadastro de usuário
+- Login e autenticação
+- Criação, edição e exclusão de lembretes
+- Organização por listas (Trabalho, Pessoal, Estudos, Saúde etc.)
+- Notificações com antecipação configurável
+- Repetição de lembretes (diário, semanal, mensal)
+- Lixeira com opção de restaurar
+- Busca de lembretes
+- Tema claro e escuro
+
+---
+
+## Tecnologias utilizadas
+
+### Frontend
+- React
+- Vite
+- React Router DOM v6
+
+### Ferramentas
+- GitHub
+- Figma
+- Trello
+
+---
+
+## Como executar o projeto
+
+### Clonar o repositório
 ```bash
-# 1. Instalar dependências
-npm install
+git clone https://github.com/jailtonVieira/SiteLembrete
+```
 
-# 2. Rodar em modo desenvolvimento
+### Entrar na pasta
+```bash
+cd SiteLembrete
+```
+
+### Instalar as dependências
+```bash
+npm install
+```
+
+### Rodar
+```bash
 npm run dev
 ```
 
-Abre em **http://localhost:5173** — entre com qualquer email e senha.
+---
 
-## Build para hospedagem (Vercel / Netlify)
+## Metodologia
+O projeto é desenvolvido utilizando a metodologia ágil Scrum, com foco em organização, divisão de tarefas e entregas contínuas.
 
-```bash
-npm run build
-```
+### O Scrum foi escolhido por permitir:
+- Melhor divisão de tarefas
+- Acompanhamento de progresso
+- Organização do time
+- Facilidade para corrigir problemas rapidamente
+- Desenvolvimento em etapas (Sprints)
 
-A pasta `dist/` gerada pode ser enviada para Vercel ou Netlify.
 
-### Deploy na Vercel
-1. Acesse vercel.com e faça login
-2. Clique em "Add New Project"
-3. Faça upload da pasta ou conecte o repositório GitHub
-4. Framework: **Vite** (detectado automaticamente)
-5. Clique em Deploy ✅
-
-### Deploy na Netlify
-1. Acesse netlify.com
-2. Arraste a pasta `dist/` direto no painel
-3. Pronto ✅
-
-## Páginas (atende o requisito de 7 rotas do professor)
-
-| Rota | Tela |
-|------|------|
-| `/login` | Login |
-| `/cadastro` | Cadastro |
-| `/` | Home / Dashboard |
-| `/criar` | Criar lembrete |
-| `/lembrete/:id` | Detalhes e edição |
-| `/listas` | Gerenciar listas |
-| `/busca` | Buscar lembretes |
-| `/lixeira` | Lixeira |
-| `/perfil` | Perfil do usuário |
-
-## Conectar ao back end
-
-Em `src/context/AuthContext.jsx`, descomente as linhas da API:
-```js
-const API_URL = 'http://IP_DO_SERVIDOR:3000';
-```
-
-## Estrutura do projeto
-
-```
-appLembreteVite/
-├── index.html              ← raiz (diferença do Vite)
-├── vite.config.js
-├── package.json
-└── src/
-    ├── main.jsx            ← entry point (diferença do Vite)
-    ├── App.jsx
-    ├── global.css
-    ├── context/
-    │   ├── AuthContext.jsx
-    │   ├── LembretesContext.jsx
-    │   ├── ListasContext.jsx
-    │   └── TemaContext.jsx
-    ├── components/
-    │   ├── Layout.jsx
-    │   └── LembreteCard.jsx
-    └── pages/
-        ├── Auth/
-        ├── Home/
-        ├── Lembrete/
-        ├── Listas/
-        ├── Busca/
-        ├── Lixeira/
-        └── Perfil/
-```
+## Conclusão
+O projeto busca auxiliar usuários na organização de rotinas, utilizando lembretes e notificações para reduzir o esquecimento de compromissos.
